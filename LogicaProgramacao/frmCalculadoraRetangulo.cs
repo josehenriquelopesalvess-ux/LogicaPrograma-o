@@ -1,4 +1,5 @@
-﻿using System;
+﻿using LogicaProgramacao.classe;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -37,6 +38,27 @@ namespace LogicaProgramacao
             {
                 MessageBox.Show("Preencher o campo Perimetro");
                 LimparCamposPerimetro();
+            }
+            else
+            {
+                double area, perimetro, resultadoArea, resultadoPerimetro;
+                try
+                {
+                    area = Convert.ToDouble(txtArea.Text);
+                    perimetro = Convert.ToDouble(txtPerimetro.Text);
+
+                    Calculo obj = new Calculo();
+
+                    resultadoArea = obj.Area(area, perimetro);
+                    resultadoPerimetro = obj.perimetro(area, perimetro);
+
+                    lblArea.Text = resultadoArea.ToString("C2");
+                    lblPerimetro.Text = resultadoPerimetro.ToString("C2");
+                }
+                catch
+                {
+                    MessageBox.Show("Preencher somente com numeros");
+                }
             }
         }
 
