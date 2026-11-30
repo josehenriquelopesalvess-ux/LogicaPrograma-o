@@ -33,7 +33,9 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="System" />
+    <Reference Include="System">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.dll</HintPath>
+    </Reference>
     <Reference Include="System.Core" />
     <Reference Include="System.Xml.Linq" />
     <Reference Include="System.Data.DataSetExtensions" />
@@ -46,11 +48,30 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="classe\Calculo.cs" />
+    <Compile Include="frmCalculadoraRetangulo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmCalculadoraRetangulo.Designer.cs">
+      <DependentUpon>frmCalculadoraRetangulo.cs</DependentUpon>
+    </Compile>
     <Compile Include="frmCalculo.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="frmCalculo.Designer.cs">
       <DependentUpon>frmCalculo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmCalculoPorcentagem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmCalculoPorcentagem.Designer.cs">
+      <DependentUpon>frmCalculoPorcentagem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmConversao.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmConversao.Designer.cs">
+      <DependentUpon>frmConversao.cs</DependentUpon>
     </Compile>
     <Compile Include="frmDadosUsuario.cs">
       <SubType>Form</SubType>
@@ -58,13 +79,247 @@
     <Compile Include="frmDadosUsuario.Designer.cs">
       <DependentUpon>frmDadosUsuario.cs</DependentUpon>
     </Compile>
+    <Compile Include="frmEx1Calculo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEx1Calculo.Designer.cs">
+      <DependentUpon>frmEx1Calculo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmEx1Contagem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEx1Contagem.Designer.cs">
+      <DependentUpon>frmEx1Contagem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmEx1Maioridade.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEx1Maioridade.Designer.cs">
+      <DependentUpon>frmEx1Maioridade.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmEx1PainelAlturas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEx1PainelAlturas.Designer.cs">
+      <DependentUpon>frmEx1PainelAlturas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmEx1Turno.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEx1Turno.Designer.cs">
+      <DependentUpon>frmEx1Turno.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmEx1TurnoEnun.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEx1TurnoEnun.Designer.cs">
+      <DependentUpon>frmEx1TurnoEnun.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmEx2Calculo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEx2Calculo.Designer.cs">
+      <DependentUpon>frmEx2Calculo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmEX2cliente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEX2cliente.Designer.cs">
+      <DependentUpon>frmEX2cliente.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmEx2Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEx2Login.Designer.cs">
+      <DependentUpon>frmEx2Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmEx2PainelTemperaturas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEx2PainelTemperaturas.Designer.cs">
+      <DependentUpon>frmEx2PainelTemperaturas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmEx3Combustivel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEx3Combustivel.Designer.cs">
+      <DependentUpon>frmEx3Combustivel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmEx3FreteGratis.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEx3FreteGratis.Designer.cs">
+      <DependentUpon>frmEx3FreteGratis.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmEx3PainelSalarios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEx3PainelSalarios.Designer.cs">
+      <DependentUpon>frmEx3PainelSalarios.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmEx3Veiculo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmEx3Veiculo.Designer.cs">
+      <DependentUpon>frmEx3Veiculo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmExemploOperador.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmExemploOperador.Designer.cs">
+      <DependentUpon>frmExemploOperador.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmExemploOperador2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmExemploOperador2.Designer.cs">
+      <DependentUpon>frmExemploOperador2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmFuncaoExemplo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmFuncaoExemplo.Designer.cs">
+      <DependentUpon>frmFuncaoExemplo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmLacoExemplo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLacoExemplo.Designer.cs">
+      <DependentUpon>frmLacoExemplo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmLinqEX1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLinqEX1.Designer.cs">
+      <DependentUpon>frmLinqEX1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmMetodo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMetodo.Designer.cs">
+      <DependentUpon>frmMetodo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmCalcularVenda.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmCalcularVenda.Designer.cs">
+      <DependentUpon>frmCalcularVenda.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmNomesEX2Linq.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmNomesEX2Linq.Designer.cs">
+      <DependentUpon>frmNomesEX2Linq.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmPrecoEX3Linq.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPrecoEX3Linq.Designer.cs">
+      <DependentUpon>frmPrecoEX3Linq.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmTabuada.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmTabuada.Designer.cs">
+      <DependentUpon>frmTabuada.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmUrna.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUrna.Designer.cs">
+      <DependentUpon>frmUrna.cs</DependentUpon>
+    </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="frmCalculadoraRetangulo.resx">
+      <DependentUpon>frmCalculadoraRetangulo.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="frmCalculo.resx">
       <DependentUpon>frmCalculo.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="frmCalculoPorcentagem.resx">
+      <DependentUpon>frmCalculoPorcentagem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmConversao.resx">
+      <DependentUpon>frmConversao.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="frmDadosUsuario.resx">
       <DependentUpon>frmDadosUsuario.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmEx1Calculo.resx">
+      <DependentUpon>frmEx1Calculo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmEx1Contagem.resx">
+      <DependentUpon>frmEx1Contagem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmEx1Maioridade.resx">
+      <DependentUpon>frmEx1Maioridade.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmEx1PainelAlturas.resx">
+      <DependentUpon>frmEx1PainelAlturas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmEx1Turno.resx">
+      <DependentUpon>frmEx1Turno.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmEx1TurnoEnun.resx">
+      <DependentUpon>frmEx1TurnoEnun.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmEx2Calculo.resx">
+      <DependentUpon>frmEx2Calculo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmEX2cliente.resx">
+      <DependentUpon>frmEX2cliente.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmEx2Login.resx">
+      <DependentUpon>frmEx2Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmEx2PainelTemperaturas.resx">
+      <DependentUpon>frmEx2PainelTemperaturas.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmEx3Combustivel.resx">
+      <DependentUpon>frmEx3Combustivel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmEx3FreteGratis.resx">
+      <DependentUpon>frmEx3FreteGratis.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmEx3PainelSalarios.resx">
+      <DependentUpon>frmEx3PainelSalarios.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmEx3Veiculo.resx">
+      <DependentUpon>frmEx3Veiculo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmExemploOperador.resx">
+      <DependentUpon>frmExemploOperador.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmExemploOperador2.resx">
+      <DependentUpon>frmExemploOperador2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmFuncaoExemplo.resx">
+      <DependentUpon>frmFuncaoExemplo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmLacoExemplo.resx">
+      <DependentUpon>frmLacoExemplo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmLinqEX1.resx">
+      <DependentUpon>frmLinqEX1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMetodo.resx">
+      <DependentUpon>frmMetodo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmCalcularVenda.resx">
+      <DependentUpon>frmCalcularVenda.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmNomesEX2Linq.resx">
+      <DependentUpon>frmNomesEX2Linq.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPrecoEX3Linq.resx">
+      <DependentUpon>frmPrecoEX3Linq.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmTabuada.resx">
+      <DependentUpon>frmTabuada.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmUrna.resx">
+      <DependentUpon>frmUrna.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>

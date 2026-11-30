@@ -128,7 +128,7 @@
             this.txtN1Subtracao.Location = new System.Drawing.Point(227, 195);
             this.txtN1Subtracao.Name = "txtN1Subtracao";
             this.txtN1Subtracao.Size = new System.Drawing.Size(100, 30);
-            this.txtN1Subtracao.TabIndex = 1;
+            this.txtN1Subtracao.TabIndex = 4;
             this.txtN1Subtracao.TextChanged += new System.EventHandler(this.textBox1_TextChanged);
             // 
             // label4
@@ -147,7 +147,7 @@
             this.txtN2Subtracao.Location = new System.Drawing.Point(450, 195);
             this.txtN2Subtracao.Name = "txtN2Subtracao";
             this.txtN2Subtracao.Size = new System.Drawing.Size(100, 30);
-            this.txtN2Subtracao.TabIndex = 2;
+            this.txtN2Subtracao.TabIndex = 5;
             this.txtN2Subtracao.TextChanged += new System.EventHandler(this.textBox1_TextChanged);
             // 
             // btnSubtrair
@@ -156,7 +156,7 @@
             this.btnSubtrair.Location = new System.Drawing.Point(578, 195);
             this.btnSubtrair.Name = "btnSubtrair";
             this.btnSubtrair.Size = new System.Drawing.Size(150, 39);
-            this.btnSubtrair.TabIndex = 3;
+            this.btnSubtrair.TabIndex = 6;
             this.btnSubtrair.Text = "SUBTRAIR";
             this.btnSubtrair.UseVisualStyleBackColor = true;
             this.btnSubtrair.Click += new System.EventHandler(this.btmSubtrair_Click);
@@ -186,7 +186,7 @@
             this.txtN1Dividir.Location = new System.Drawing.Point(227, 252);
             this.txtN1Dividir.Name = "txtN1Dividir";
             this.txtN1Dividir.Size = new System.Drawing.Size(100, 30);
-            this.txtN1Dividir.TabIndex = 1;
+            this.txtN1Dividir.TabIndex = 7;
             this.txtN1Dividir.TextChanged += new System.EventHandler(this.textBox1_TextChanged);
             // 
             // label6
@@ -205,7 +205,7 @@
             this.txtN2Dividir.Location = new System.Drawing.Point(450, 252);
             this.txtN2Dividir.Name = "txtN2Dividir";
             this.txtN2Dividir.Size = new System.Drawing.Size(100, 30);
-            this.txtN2Dividir.TabIndex = 2;
+            this.txtN2Dividir.TabIndex = 8;
             this.txtN2Dividir.TextChanged += new System.EventHandler(this.textBox1_TextChanged);
             // 
             // btnDividir
@@ -214,7 +214,7 @@
             this.btnDividir.Location = new System.Drawing.Point(578, 252);
             this.btnDividir.Name = "btnDividir";
             this.btnDividir.Size = new System.Drawing.Size(150, 34);
-            this.btnDividir.TabIndex = 3;
+            this.btnDividir.TabIndex = 9;
             this.btnDividir.Text = "DIVIDIR";
             this.btnDividir.UseVisualStyleBackColor = true;
             this.btnDividir.Click += new System.EventHandler(this.btm_Click);
@@ -244,7 +244,7 @@
             this.txtN1Multiplicar.Location = new System.Drawing.Point(227, 302);
             this.txtN1Multiplicar.Name = "txtN1Multiplicar";
             this.txtN1Multiplicar.Size = new System.Drawing.Size(100, 30);
-            this.txtN1Multiplicar.TabIndex = 1;
+            this.txtN1Multiplicar.TabIndex = 10;
             this.txtN1Multiplicar.TextChanged += new System.EventHandler(this.textBox1_TextChanged);
             // 
             // label8
@@ -263,7 +263,7 @@
             this.txtN2Multiplicar.Location = new System.Drawing.Point(450, 304);
             this.txtN2Multiplicar.Name = "txtN2Multiplicar";
             this.txtN2Multiplicar.Size = new System.Drawing.Size(100, 30);
-            this.txtN2Multiplicar.TabIndex = 2;
+            this.txtN2Multiplicar.TabIndex = 11;
             this.txtN2Multiplicar.TextChanged += new System.EventHandler(this.textBox1_TextChanged);
             // 
             // btnMultiplicar
@@ -272,7 +272,7 @@
             this.btnMultiplicar.Location = new System.Drawing.Point(578, 302);
             this.btnMultiplicar.Name = "btnMultiplicar";
             this.btnMultiplicar.Size = new System.Drawing.Size(150, 36);
-            this.btnMultiplicar.TabIndex = 3;
+            this.btnMultiplicar.TabIndex = 12;
             this.btnMultiplicar.Text = "MULTIPLICAR";
             this.btnMultiplicar.UseVisualStyleBackColor = true;
             this.btnMultiplicar.Click += new System.EventHandler(this.btn_Click);

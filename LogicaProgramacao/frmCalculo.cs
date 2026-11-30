@@ -128,7 +128,35 @@ namespace LogicaProgramacao
 
         private void btn_Click(object sender, EventArgs e)
         {
+            if (txtN1Multiplicar.Text.Trim() == string.Empty) 
+            {
+                MessageBox.Show("Preencher o Numero 1 Corretamente");
+                txtN1Multiplicar.Focus();
+                txtN1Multiplicar.Clear();
+            }
+            else if (txtN2Multiplicar.Text.Trim() == string.Empty)
+            {
+                MessageBox.Show("Preencher o Numero 2 Corretamente");
+                txtN2Multiplicar.Focus();
+                txtN2Multiplicar.Clear();
+            }
+            else
+            {
+                double numero1, numero2, resultado;
+                try
+                {
+                    numero1 = Convert.ToDouble(txtN1Multiplicar.Text);
+                    numero2 = Convert.ToDouble(txtN2Multiplicar.Text);
 
+                    resultado = numero1 * numero2;
+
+                    txtResultadoMultiplicar.Text = Convert.ToString(resultado);
+                }
+                catch
+                {
+                    MessageBox.Show("Digitar o Numero Corretamente");
+                }
+            }
         }
     }
 }
