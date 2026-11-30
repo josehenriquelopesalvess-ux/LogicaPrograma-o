@@ -16,7 +16,7 @@ namespace LogicaProgramacao
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new frmCalculadoraRetangulo());
+            Application.Run(new frmCalculadoraSalario());
         }
     }
 }

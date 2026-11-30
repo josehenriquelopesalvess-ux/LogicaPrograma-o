@@ -49,11 +49,23 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="classe\Calculo.cs" />
+    <Compile Include="frmCalculadoraDesconto.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmCalculadoraDesconto.Designer.cs">
+      <DependentUpon>frmCalculadoraDesconto.cs</DependentUpon>
+    </Compile>
     <Compile Include="frmCalculadoraRetangulo.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="frmCalculadoraRetangulo.Designer.cs">
       <DependentUpon>frmCalculadoraRetangulo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmCalculadoraSalario.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmCalculadoraSalario.Designer.cs">
+      <DependentUpon>frmCalculadoraSalario.cs</DependentUpon>
     </Compile>
     <Compile Include="frmCalculo.cs">
       <SubType>Form</SubType>
@@ -231,8 +243,14 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="frmCalculadoraDesconto.resx">
+      <DependentUpon>frmCalculadoraDesconto.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="frmCalculadoraRetangulo.resx">
       <DependentUpon>frmCalculadoraRetangulo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmCalculadoraSalario.resx">
+      <DependentUpon>frmCalculadoraSalario.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="frmCalculo.resx">
       <DependentUpon>frmCalculo.cs</DependentUpon>
